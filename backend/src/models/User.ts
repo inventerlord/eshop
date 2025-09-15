@@ -42,6 +42,10 @@ const userSchema: Schema = new Schema<IUser>(
             select: false,
             default: ""
         },
+        password_reset_token_expires: {
+            type: Date,
+            required: false,
+        },
         role: {
             type: String,
             required: true,

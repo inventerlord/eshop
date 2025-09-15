@@ -13,6 +13,7 @@ export interface IUser extends Document {
     image?: string;
     password: string;
     password_reset_token?: string;
+    password_reset_token_expires?: Date;
     role: Role;
     status: boolean;
     suspanding_reasons?: string[];
