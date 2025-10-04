@@ -132,7 +132,10 @@ const Layout = () => {
                     <DropdownMenuItem asChild>
                       <Link to={"/login"}>Login</Link>
                     </DropdownMenuItem>
-                    <DropdownMenuItem>Register</DropdownMenuItem>
+                    <DropdownMenuItem asChild>
+                      <Link to={"/register"}>Login</Link>
+                      
+                    </DropdownMenuItem>
                   </>)}
 
                 </DropdownMenuContent>

@@ -6,7 +6,11 @@
   "scripts": {
     "build": "tsc && tsc-alias",
     "start": "node dist/server.js",
-    "dev": "nodemon"
+    "dev": "nodemon",
+    "seed:admin": "ts-node -r tsconfig-paths/register src/seeders/cli.ts seed:admin",
+    "clear:admin": "ts-node -r tsconfig-paths/register src/seeders/cli.ts clear:admin",
+    "refresh:admin": "ts-node -r tsconfig-paths/register src/seeders/cli.ts refresh:admin",
+    "list:admin": "ts-node -r tsconfig-paths/register src/seeders/cli.ts list:admin"
   },
   "keywords": [],
   "author": "",

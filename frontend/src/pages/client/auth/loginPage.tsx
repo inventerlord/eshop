@@ -56,7 +56,7 @@ const LoginPage = () => {
     try {
       await loginMutation.mutateAsync(data)
 
-    } catch { 
+    } catch {
       // Handeled in Mutation Error
     }
   };
