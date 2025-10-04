@@ -41,6 +41,5 @@ export const AdminProtectedRoute = ({ children }: ChildrenProps) => {
 
   if (!admin) return <Navigate to={"/admin/login"} replace />
 
-
   return <LazyLoader>{children}</LazyLoader>
 }
